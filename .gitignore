@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+*.env
+
+# Private keys and certificates
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# AWS credentials and local CLI config
+.aws/
+credentials
+*credentials*.json
+*secret*.json
+!policies/vpce-secretsmanager-policy.json
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
