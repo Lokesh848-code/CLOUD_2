@@ -157,8 +157,7 @@ Security groups in AWS are **stateful**: return traffic for an allowed connectio
 ### Attached Policy Documents
 
 1. **EC2 Trust Policy** — [policies/ec2-trust-policy.json](../policies/ec2-trust-policy.json)
-   - Allows only the EC2 service (`ec2.amazonaws.com`) in `<ACCOUNT_ID>` to assume the `student-records-app-role`.
-   - Uses `aws:SourceAccount` to guard against the confused-deputy problem.
+   - Allows only the EC2 service (`ec2.amazonaws.com`) to assume the `student-records-app-role`.
 
 2. **App Role Permissions Policy** — [policies/app-role-policy.json](../policies/app-role-policy.json)
    - `secretsmanager:GetSecretValue` — scoped to the **single exact secret ARN** and only the `AWSCURRENT` version stage.
